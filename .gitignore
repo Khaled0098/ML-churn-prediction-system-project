@@ -1,0 +1,32 @@
+# Data (never commit raw data to git)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+.venv/
+churn-prediction/
+
+# Model artifacts (too large for git)
+models/*.pkl
+
+# SHAP plots output
+outputs/
+
+# Claude memory
+.claude/
+
+# MLflow
+mlruns/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
